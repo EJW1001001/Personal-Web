@@ -205,3 +205,7 @@ not been built.
 - The root `package.json` / `package-lock.json` only list three.js packages, which
   `frontend/` already declares. They look like a stray `npm install` at the repo root
   and are not used by either app.
+
+## Private contact data
+
+The phone number (and any other private contact detail) is **not** in the repository. To show it on your local or deployed build, create `frontend/src/data/contact.private.json` (git-ignored) based on `contact.private.example.json`. Without that file the site builds normally and simply hides the phone.
