@@ -212,10 +212,10 @@ commit: both clients got `game_start` and then **0** `game_state_update` events.
 - Add ghost–player collisions and a game-over state to Pacman.
 - Add a GitHub Actions workflow running typecheck, lint, Vitest, pytest and CTest.
 - Restrict `CORS_ORIGIN` in production (it defaults to `*`).
-- Contact data (phone number, email, location) is hard-coded in
+- Contact data (email, city-level location) is hard-coded in
   `frontend/src/data/contact.data.ts`, and profile photos are in `public/`. This is
-  intentional for a CV site, but the owner may not want the phone number in a public
-  repo. Not changed.
+  intentional for a CV site. The phone number was removed from the site in a follow-up
+  (it remains in the first commit of the history).
 
 ## Anything you could not verify
 

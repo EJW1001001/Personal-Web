@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Github, Linkedin, Mail, Phone, MapPin, ExternalLink, Sparkles } from 'lucide-react';
+import { X, Github, Linkedin, Mail, MapPin, ExternalLink, Sparkles } from 'lucide-react';
 import { contactData as contactInfo } from '../../data/contact.data';
 
 interface ContactModalProps {
@@ -106,20 +106,6 @@ const ContactModal = ({ isOpen, onClose }: ContactModalProps) => {
                   <ExternalLink size={14} className="text-slate-200 group-hover:text-blue-400 transition-colors flex-shrink-0" />
                 </a>
 
-                {/* Phone */}
-                <a
-                  href={`tel:${contactInfo.phone.replace(/\s/g, '')}`}
-                  className="flex items-center gap-4 px-5 py-5 rounded-2xl border border-slate-100 hover:border-emerald-200 hover:bg-emerald-50/50 transition-all duration-300 group no-underline hover:shadow-lg hover:shadow-emerald-100/50 hover:-translate-y-0.5"
-                >
-                  <div className="w-12 h-12 rounded-xl bg-emerald-100 flex items-center justify-center flex-shrink-0 group-hover:bg-emerald-200 group-hover:scale-110 transition-all duration-300">
-                    <Phone size={22} className="text-emerald-600" />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <p className="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] mb-1">Phone</p>
-                    <p className="text-[13px] font-semibold text-slate-700">{contactInfo.phone}</p>
-                  </div>
-                  <ExternalLink size={14} className="text-slate-200 group-hover:text-emerald-400 transition-colors flex-shrink-0" />
-                </a>
 
                 {/* GitHub */}
                 <a

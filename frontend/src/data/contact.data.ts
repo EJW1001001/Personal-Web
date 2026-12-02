@@ -2,7 +2,6 @@ export const contactData = {
   name: 'Emmanuel Valenciano',
   fullName: 'Emmanuel Valenciano Villalobos',
   email: 'emmanuel.j.valenciano@gmail.com',
-  phone: 'REDACTED',
   location: 'San José, Costa Rica',
   github: {
     url: 'https://github.com/EJW1001001',
